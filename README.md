@@ -54,7 +54,10 @@ AI Horde runs on volunteers' computers. The scripts send one request at a time: 
 The loop maker, preview strip, cover maker, contact sheet and crop tool were run on 23 December 2026. The AI Horde scripts and `toon_composite.gd` were not run again after they were tidied up for this release.
 
 ## Licence
-No licence has been chosen yet. Use the tools freely; ask before you republish the code.
+Use, change and share it, also commercially, as long as you keep the credit.
+
+- **Code:** [MIT](LICENSE)
+- **Texts:** [CC BY 4.0](LICENSE-CC-BY). Credit: *Milscap, WSFM*
 
 ## Made by
 Milscap ([@RecognizesReal](https://x.com/RecognizesReal)) of Weird Science 'N Freakin' Magick (WSFM), with AI help. Part of the free tools shared with [The Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/).
