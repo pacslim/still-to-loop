@@ -1,0 +1,50 @@
+{
+ "name": "Cinemagraph Loop",
+ "version": 2,
+ "about": "AI Horde style for still-camera loop frames. One base image, then img2img frames with the same seed and low denoise, so only the masked motion changes.",
+ "prompt": "{p}, cinemagraph still frame, locked camera, identical composition, consistent lighting, high quality, detailed, clean lines ### {np}blurry, camera movement, zoom, different composition, extra people, text, logo, watermark, childlike, age ambiguous, deformed hands, extra fingers, rain indoors, water leak",
+ "model": "Juggernaut XL",
+ "params": {
+  "sampler_name": "k_euler_a",
+  "steps": 28,
+  "cfg_scale": 6.5,
+  "width": 832,
+  "height": 1216,
+  "karras": true,
+  "hires_fix": false,
+  "clip_skip": 1
+ },
+ "anim": {
+  "keyframes": 6,
+  "seed": "fixed: same seed for every frame",
+  "denoising_strength_img2img": 0.28,
+  "fps": 24,
+  "loop": "crossfade for rain, fire, smoke, water; ping-pong only for flicker or sway",
+  "frames_between_keys": 4,
+  "max_fps": 25,
+  "fps_export": "23.976 or 24, never over 25",
+  "loop_seconds": "3-8 (frames = fps x seconds, e.g. 24 x 4 = 96)",
+  "max_motions": 3
+ },
+ "motion_presets": {
+  "fire": "fireplace flames shift shape, embers glow brighter then dimmer",
+  "rain_window": "raindrops run down the outside of the closed window glass, interior dry",
+  "candle": "candle flame sways gently, soft light flicker",
+  "hair_breeze": "a few strands of hair lift in a light breeze",
+  "steam": "steam curls up from the teacup",
+  "neon": "neon sign light pulses softly on the wall",
+  "lightning_outside": "one soft double flash outside the window, room light lifts briefly, rain streaks outside; no full-frame strobe",
+  "kettle_steam": "steam rises from the kettle spout",
+  "curtain_sway": "curtain sways gently near the closed window"
+ },
+ "rules": [
+  "Adults only; clear adult face.",
+  "Interiors dry: rain only outside closed glass.",
+  "Never reverse falling rain or water.",
+  "Save prompt, seed, model, settings and every frame.",
+  "Mask motion zones; walls, furniture and the face stay still unless a blink or breath is planned.",
+  "Loop test: first and last frame match; no face, hand or object morphing.",
+  "Accessibility: no rapid strobe; also export a still PNG poster frame.",
+  "File names: world-room-motion-fps-duration.mp4 and character-variant-style-size-seed.png."
+ ]
+}
