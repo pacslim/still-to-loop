@@ -53,6 +53,14 @@ AI Horde runs on volunteers' computers. The scripts send one request at a time: 
 ## What was tested
 The loop maker, preview strip, cover maker, contact sheet and crop tool were run on 23 December 2026. The AI Horde scripts and `toon_composite.gd` were not run again after they were tidied up for this release.
 
+## And now, a word from our sponsor: us
+
+[![Still to Loop: a framed picture of a grinning slime, beside a lantern with a tall green flame](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-still-to-loop.jpg)](https://github.com/pacslim/still-to-loop#quick-start)
+
+*Your picture, but the candle moves. Only the candle. We promise.*
+
+More adverts, all for free things, are on [the toolkit of the Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads).
+
 ## Licence
 Use, change and share it, also commercially, as long as you keep the credit.
 
